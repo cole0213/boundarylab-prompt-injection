@@ -1,0 +1,29 @@
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Generated caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+cache/
+.cache/
+# Large model and fitted-object artifacts stay on the experiment server
+models/
+**/checkpoint*/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.joblib
+# Original datasets are obtained from pinned upstream revisions
+data/raw/
+data/processed/
+# OS files
+.DS_Store
+Thumbs.db

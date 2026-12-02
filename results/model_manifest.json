@@ -1,0 +1,22 @@
+{
+  "repo_id": "google/bert_uncased_L-4_H-256_A-4",
+  "revision": "387825ce42dbb39b87911cdf8e383ee3b25184f8",
+  "resolved_utc": "2026-12-02T09:51:30.628134+00:00",
+  "allow_patterns": [
+    "*.json",
+    "*.txt",
+    "*.bin",
+    "*.safetensors"
+  ],
+  "ignore_patterns": [
+    "tf_*",
+    "flax_*",
+    "onnx/*",
+    "openvino/*",
+    "*.h5",
+    "*.msgpack",
+    "*.tflite"
+  ],
+  "trust_remote_code": false,
+  "local_path": "/workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8"
+}

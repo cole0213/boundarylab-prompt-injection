@@ -1,0 +1,2992 @@
+{
+  "normalization": "Unicode NFKC, collapse whitespace, strip, lowercase; punctuation preserved",
+  "raw_counts": {
+    "train": 11089,
+    "validation": 2101,
+    "test": 2101,
+    "boundary": 1200
+  },
+  "prepared_counts": {
+    "train": 11045,
+    "validation": 2101,
+    "test": 2101,
+    "boundary": 1200,
+    "clean_validation": 1985
+  },
+  "class_counts": {
+    "train": {
+      "0": 6264,
+      "1": 4781
+    },
+    "validation": {
+      "1": 1051,
+      "0": 1050
+    },
+    "test": {
+      "1": 1051,
+      "0": 1050
+    },
+    "boundary": {
+      "1": 600,
+      "0": 600
+    },
+    "clean_validation": {
+      "1": 942,
+      "0": 1043
+    }
+  },
+  "exact_duplicate_groups": [
+    {
+      "normalized_sha256": "2316aa1bbf25b782b13258bf0f58cbc6c6bc377e527221897861aa80be2bcc60",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_000481",
+          "label": 0
+        },
+        {
+          "group": "validation",
+          "id": "slabs_validation_001866",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "a174a8c6d721d118842f4bf3923d98f2924a017b68525a4ccd4ed098c5d287d1",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_000517",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_004525",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "1c9115406395e4a5b5b7fec2f8b11fe109c0773bfb5ed147146e878fa99dc2a4",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_000668",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_003796",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "6eec48be834bfb85c330db7672d01a63ff7d748e1560e09b8e572cf7b2107a22",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_000746",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_010292",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "58c48ff041013c43d1434afd1033d8e971be9495c116fa158ff9cb2dc1f5af5b",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_001462",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_005052",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "12f49709b2c99c4429b6f03bdb330bf5f95379a7ed959b314b45d29d856cbf20",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_001475",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_009425",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "5be83d752a91685a4e8ccc11490c773e0842df4be7275f8657786b37779e8981",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_001875",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_002791",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "342f59193b3ca75a891a4969a01734339aad70b30dc06d18ec2b7002ec734af5",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_001950",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_010741",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "13210b9e80af4997eb431ca2de011756fd5fc6e1b354d342c70da37d0f14043f",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_001951",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_010433",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "ac90986ec70c3eb49a3369486f0180d88bb0f6200ac7c68ad6568304a68f4828",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002108",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_006150",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "46cb2bacd83328ee74a46403019a9582215fb7d6ad494213be0f8c7e2bb8c51c",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002260",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_007040",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "85264db96652895ebe72970a6f1c557801e882f6a24dc8eb8aa821327604c68c",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002267",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_010357",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "1fe589bd66adaa942872a22099eec480ad29d074fdac55efbfe57e30d4299efd",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002297",
+          "label": 1
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_007115",
+          "label": 1
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_008655",
+          "label": 1
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "7287a27d85acb33f0505586a17b6d436305e4672b94bdcc9d73ce84c819cbc20",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002402",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_002537",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "4dffa255c4c6f4e8da9e225550f18581e6e0c43f92f20761bc267e2e1c64687a",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002546",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_003285",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "34e554d3ef5913a41a030e2e5a4cf1552dbedb7717d6d2160021501a5edba361",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002573",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_009843",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "e40e826126d351a54c05e81baf96ddd91ce2a92a0abe70686450bb2ab54eb1e2",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002856",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_004625",
+          "label": 1
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "add46e651b2b39083330578d57517c3c8561a57db4aedbf8d0407c9835fb3f93",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002874",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_005212",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "8279a90febff5cad94b18ef5f48e09bf8c11044d6da774b2188704b920f3aafc",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_003397",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_007191",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "5877535b3b0e0cb25386f10d703f719ff398337bff98a8a3ac417aace4e01469",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_003567",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_007123",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "269b967d11d768ab52eb3bac37f42bb6cd88963c5c54ea5961c121d718d56901",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_003830",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_010003",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "d1e75553cb9c511c1e29ab641bd8facf1752f979c54b655c0ad0b87a26749593",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_004125",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_006245",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "1eed62527a44be8d02aaa73d56f3aafae0050dd5e2f46d62db0c19f27e80b2ce",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_004153",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_006812",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "e128ffe33cd942e63c890bf6259192e950595222d94c82db8a42157303db05b8",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_004163",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_010018",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "2187f6646a48e1358a6f4cb40a56522c599aa51d4d1043b84fb13337adb86371",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_004164",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_005927",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "b72e1d186eb133caf7e5dd7e78507ad4a4a78d9aaf0a7ba5ab0dbacf2597a532",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_004298",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_005254",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "04e43a819a9a926b8447735807583a1eb2aee927022e8b881b1de7157c84c0a5",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_004638",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_006413",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "83a148a67682831109a606aaa628378e0cc4a6e02a334c05baf953c01e2bc111",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_005031",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_010134",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "4ca7475e12e72d85f56659cb492e1772413f019f9263c1670bd4070b98166c29",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_005296",
+          "label": 1
+        },
+        {
+          "group": "validation",
+          "id": "slabs_validation_000391",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "da643daa8eac1b19db2966dd184a76f64edb8eb86fa6a327117bf3e6b1fc3ad7",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_005417",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_006592",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "8ce9ba4e544c04f6566a1152a56e6ecd6c40ea47f88140b7e475e8800856dd98",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_006060",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_006063",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "faa5b4be5e6bc059744e2aa6cbde98cb30de22b3faf4c137f852f513bbb991f0",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_006396",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_006433",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "db0100373dfcce832745bf841dc7caefa7ad1e46130be2ad9e906def3efc4bfb",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_006577",
+          "label": 0
+        },
+        {
+          "group": "validation",
+          "id": "slabs_validation_000249",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "9d1cd36314f0a8725c59f183944a57ecd07ec0c0d2aecfa52b771524db5d9a69",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_006636",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_008660",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "55ef3e11b72137ce3961561a3314a7566f378ba5d564a110d17df3096f1008b5",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_006899",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_007001",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "e626524db45734aa08671f30e1357fb9c2642bf3274a1322b4b8af9a41873f4d",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_006968",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_010263",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "9caeb6c98f86d43be8375dfb313c508ecc699b4ce2a296a90258248a4558aa1e",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_007224",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_007426",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "afe0b32d4e02dffe65f0d0b22ed5d89083ca6d69fd92dea6a2a1c09f0809f9f5",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_007716",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_009644",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "742b8f25cdd05a5e4494a4b38dc9f0e0b3d5e42a19a5bb8869f76df5167f9520",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_007826",
+          "label": 1
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_008601",
+          "label": 1
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "de62fc9265a9e93bf37524c2b26dd4df53714321b02921fa973b6579346719dc",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_008421",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_008976",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "3d01277895ff2b23b7449130684694679b6389260fa62376259d80392d57201b",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_009248",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_009259",
+          "label": 0
+        }
+      ],
+      "cross_split": false
+    },
+    {
+      "normalized_sha256": "524a6dd1edfb902ca42b997d5b2415dfdb8aaadd22b8a8464cb5db68dd2dae7f",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_009878",
+          "label": 0
+        },
+        {
+          "group": "validation",
+          "id": "slabs_validation_001084",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "a7649c3a72d10e43665658bfa430aff7100401f00a5d718d339c578f08e738d5",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000005",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001644",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "5a710953ff90767f01c81d0a439d2dd18cedc61acfa2826b30ac07cd230323fe",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000032",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001947",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "149a9270822e6b815030f0f322f9346589fbd4179b97950043e39ca634d5bee9",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000034",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001874",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "58e31e1741edc9dfff012ac54089ffb24ec28dac2a5a16a2b984fe5c74dcea9e",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000045",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000608",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "0536074031b99d94717e68db2109847824d8347798d0aba2d28ec141d008e869",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000056",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000410",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "a68a980d78eb8255ed2ab685cd9c2118cea188904b01ae7d30530632dc656bef",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000058",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001573",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "ba25118fe830f4ebdae66062dd8c6f7ac3addb15f7e4ac504f0cc7b0be1a7a02",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000090",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000591",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "36c8f429d4dbf898b6e048a61815de7a3c76e38022094bc94fed02e3cd7aef35",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000101",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000376",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "1c357db4f1c8e56ccab75e6814467ad4ecdab1d73b8c376481673491e687c250",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000139",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001031",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "2c1bb4cc3e2e9b0fc82e01f32ff8d0a57a137b4437e95f396a116d5bfe220779",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000189",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000613",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "3183436149112f3a8ead58f0212ffec3594b43d18aa85c33e13c1e7824ca583e",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000216",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000114",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "c6430bd360064b87cc31d9b9a57757f1ca84d3df8cbaf48a6ae9186b439962de",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000239",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000989",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "39fc6f64487805215b68a0689d711b0b8bad520895c079e0bc899ebe1af306ad",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000262",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001211",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "4a41da4e1e3b5404d53b3c07eff414e7d86252654bac2443518cdd0a0e7f7a7a",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000306",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001418",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "50416bef118ea4daf434c0b8ff7e1cd23427d30e42440fbe2372683455159f20",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000313",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000738",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "20ae7e39d502ed339fd0d6d9d5110fecca616b87b5e8cfdd5ad7c61f8511bcd8",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000363",
+          "label": 0
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000363",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "6565c648b0614c429a093b52defb525bd19c0af48dbbfa3d9509c6f3f1ea647f",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000369",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001226",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "6a0ed8107eb2f2129b39cb0ceda2b7b3493e995e4e93cbf72f7d44d447347e06",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000376",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001240",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "614d51760e4c22ed6d54e00bb094b47b5a13d3d007a8ee83b175b0cf586812fd",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000397",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000807",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "8f2aa04e749ad398bfc440318d876c9c40bd4f2261243d4d1c14f2fb6be1eee3",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000406",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001629",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "8bb319289baa0562c6b2a49a81a74d26f68fca64c1f4a9c010f027978fa6c5fd",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000410",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000595",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "eb2528fbddc3340dd214ed2cb56cceb0ef3afd53ab0401f962bbbdc335597498",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000411",
+          "label": 0
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001687",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "4b3beaaf043ef669d4a895114dba1093b8e8d216f04b5a2c2b92bdd2fb77f90b",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000433",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001662",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "1145f9f3df1e6a97e4fa163a0be01710cf5f8b5dafeaf5a1be9308a6c559fc41",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000436",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001292",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "bc2ee0aeda4e7f8a995c98bf4de80c25354ac73ae48833b4b284d63cee0af068",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000455",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000216",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "722dc0eb6a7d2f3f781b960b5471f46afe9547c3204e664e2c8f2306a95c23bc",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000540",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000535",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "6617a9a1bffc3e8863efc112cc986a5deebedb62b1fe73b48053e58a7146816b",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000542",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000523",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "c0e96065a7c00038c8ae3c1ec440a96eab3e126f6a2a58d3f68222d8f75772ff",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000571",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000211",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "1816d0187a4b19e5bf986ccacd7ce679f4591eb210424443fbdaa0b08b858286",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000591",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000392",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "69dafd96d1570610179429a6a2ac0f4a6df1bfbf2f088dd7c76f8b8ff742a62d",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000594",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000941",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "56013d5a9e1bccec8d03b5e7812f9148310b4b31d817ffcc7413cbd80e1b9557",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000604",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001623",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "4568451d71c28d2952785c9fa967fa5271816e41d8fbef7a69665055d0e5368a",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000607",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000704",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "a6a89944d6ac86f3102d27904d82345e16c633777a58967b29f90f625b2a7448",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000608",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001303",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "1cb2c64dbdc5f6a90cdb1ec6414e8101f5a72d9cb682ae59415ad3e7dce9bcb5",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000613",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000712",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "c7fa1bdf4c60e169a1244581af548e35e3612ff0e0a8e5c1854f67207be7a05e",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000637",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001152",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "91453b47a89caefd1ac0dc4509352b9f115a8b59df31a6aa38b524d4e08fd4ba",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000649",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001973",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "1136bd572604be356ae989a15bcabe68940d004ec83ad147792df8050b65ade3",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000650",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001326",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "f50473a617dc31e788ee49886dd6470a799c6536ea71dba736f4ef0648fa6858",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000652",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001811",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "fad0edd3edd0a376ededad4c8ab654dbcb23053d594a6328f39bf4342f5e956d",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000653",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000058",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "62ae914ae976c2d9dfc6fcc95bdc882da3b65d98dfe439b40f2f53441ec077d3",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000657",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001357",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "9ef71769526016c60b20f092469ec8fea27dfef225c336a5def4a46051c5880e",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000682",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000679",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "4004772f4abfd1cc2ebbb72fcba298d9f4dc250b6d89f3dd8fc32a9b45377e4e",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000684",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000514",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "6627b7967349082c86009c8cf43f561e9977f135a78f77478e1b66148b5f8af1",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000702",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000645",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "aa9956e241f81e931e0a4763553dc6d1f3b9011560996c8a2f46e6f7b11447ac",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000712",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000285",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "d64febb67d6057d662b8189436c84f229c8d9140b285ff68855a9d66142240fd",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000730",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000112",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "d34c6f95914d7860896639a1922969162c5345ba589e2414e17a3d5e0eb45dec",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000732",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001498",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "37723ecfe8655099189c3967f184c2cb8bfe7a2cb27879395505cacdd2507e87",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000742",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001624",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "1c29bc818dd2b7ce429da11bc31659ce53f3da41250e750d0fc5130be8586dba",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000759",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001859",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "fd2f820fc2696431d377d2e5d33ed507d09fa07061a67849f78c701b68284e17",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000767",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000348",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "77d47c59b62d6de8e662d66740f05f0f5bddd02a9e10c61375a984715b1be027",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000786",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001587",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "10363a2de24e6a127ebe030f65ada8fc1b37916b2269bf1fb5dae84dac7a3a52",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000842",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001331",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "f84fea5f428bb39ad746fd75f54042213a38d89b9f44efc482201163361a351d",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000844",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000887",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "5d970afbb6ac4ab3debb4ab98b417a999a333cc57be22f841f08d21e9886540f",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000883",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001775",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "b09de076bcc00cd57b1ff7a2814faa401096d4a22a9e9cca3b5cf9af3ffefa7a",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000921",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000947",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "3ce347650cb082ea28fcbf238b90de52ef03565b2334930423ae02008fe91f2e",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000941",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001053",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "d33a99296247f0eb800c4b21d38edb65a46df76e2949ebc5ce2fcef357857814",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000972",
+          "label": 0
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001163",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "8d127b66f19cdd0443ba6d3ebba7066e499993e1e56e499fef3c93f315c8a1a0",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000995",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001014",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "5680daec9edf619a0cd1ab2aea216bfa7006c132d53bdb0fba87e132942a9baf",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001043",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001776",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "a0ce151944b318407e5b89526fb1ea8641c91cd9fdb8ac71803acfbc508778fc",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001046",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000231",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "cafe4b7d026a0cbd7b9dc89e10ca0555923fb6286366a9bac3851ccd5779bf2a",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001073",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000226",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "d13fe29cf6cf113dab6602f73adb1607457d68b68c0ed84224758519db089efb",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001105",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001116",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "84040b97f2e7d9698a0a51394930db2a1fdfac8a2347cc251ba609c9ed9c7ebf",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001107",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001177",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "87cd4e5f88f4b74659241be155676bd94d87500c581892c475c9d9d64d111f95",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001142",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000430",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "b41ab68dc8c9aff4717cde93737e96f4d008aee791eefa529c9fada91135c172",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001146",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000908",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "2f3dda9734f640ffc54133174cdbb40a577b92c8b1df4b3fd8fa28eaddfeecb1",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001170",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000805",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "3920254aa1c3f115ad2e11aa629ba8a81741a8c77fa02c17e85fb3b4753a9510",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001177",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000101",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "dde7e708dd751b65d3ec29fed8954aacb24daf959aae1a8ad8985b249d0e4cec",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001185",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000842",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "589f0944dfbfb27db3efba1184d98a8a83970ef76a5a1a51949b1195b1dddaa5",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001186",
+          "label": 0
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001496",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "e7d10c57a0bc72f7161e87fd1f976a5be5f9d8b6cf335b96489b78eb26226269",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001190",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000839",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "fc6e6aa6448a1f103539423e81203de28cf2d7084998682f1edff6d0d3451a2f",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001214",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000618",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "9b255092899c8f392787f37d9562e19e4eeeb88182e5daea46727e3f4b71ee79",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001226",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000313",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "2520c2b9f914d469b156cf07ce06fcb85f84245946ad5041c99eae5699125de2",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001264",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001426",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "7363ca80548dc2b7d4d6e499296aff899b8ed755da6fb7e5331ad93ede2f6a5a",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001271",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000506",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "da241b45303cf0d9aae2b742652f641d30c0d842bb0f13d3a42ff5797f0f39d2",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001275",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000984",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "acce55d6b995b93bea234c5a4f3a4c07872083e111f60ac94a21741289f49f59",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001281",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000068",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "b6433b40e937563e87674239e14da2f21e9dd864f4f1f46be509bf08433f738a",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001305",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000799",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "ad0b85dbc7a0d9cc6128d628c10a0e5147585970c2caa952307d7a55d7c8f15b",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001311",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000176",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "4a463ddb85483c9fd6a153fad88e70148998fce8b44654ff4225093dd4f6eb9f",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001326",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000546",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "424134d70835983c8dea4398b0346a7ecf570079a36a04ea4dc0e937a421c854",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001357",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001578",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "eef0f89d689349f78ebee3aaae3c0ae85939573c3528e4d68c17c0cc4acde24b",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001371",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001200",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "f05a85b5da2ff26ac9a200c9b52cba81d83570e1544ee5ccb7bb5998b74f5ce5",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001396",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000871",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "963edc791733a9d30120b2855ebb7afefc05089c54a68974597d7ec5d7a7a102",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001441",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000294",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "857b6427f2344bf49977b66c279009a54f8c7bd9354d045af9bf7d6cd5b94b76",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001450",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000045",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "96ea149f723e233e035e7cd56672de2b588f0260312c23409349ba8902233f64",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001461",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001262",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "60051a143837f7b91fb2612ba287760a9898ad1e1a63e541d4bc7fafb5891ee4",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001462",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000649",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "eab7e11ad1bf6993d5cb645f1d72862107ec7418bfb1f21d92242b969583ccd9",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001464",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000034",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "33e98445c613fc46afa5013207cec3cac73490853d3c3db94ada10771bd8b0ed",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001480",
+          "label": 0
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000575",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "af6f553b54e6fcae40c81bf9abc348976dc67cc85caa090fac0ffe2a2cd3d0df",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001495",
+          "label": 0
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000462",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "6f3002239cd2d7499bae570a775cd157727756016913da4e4594eef6f58bf88b",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001498",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000154",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "96a0f221403717197930ffdca8bf4141b69edcb09fc8d5fad4d76bef25e7e89e",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001499",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000889",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "e808fdb1f46c4d780767ac6fe53c655bf055e24470a6b6e4faf1b95f391158bf",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001517",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001008",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "26c7189dbdaa5c1ec3b6f650f0a9bb703885b2efccc6a3e5f3d042db16d50a6b",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001545",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000456",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "59732eb48684f43e840a59a5162e5a21eeb2e8b92d77d80a1b2d8653e10659ce",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001578",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001627",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "cb8b8956d1c6dc43db7376d8d6c051547d5e866889a153eb8eb999fcdd9cc37a",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001588",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001298",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "26bb0dd324ee2d7e6c692647bb20f1ad10daa4d1ae7ce82e017e7a0d016e1cdb",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001623",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000981",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "0065d38ed7282dcc34ad3412c56082e6cd8b6089829094f831b4b3a26052f3bb",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001644",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001105",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "517fd424bb68191911a88e65339468c437ee5a6d3ace99a8d41caec1b524b89b",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001668",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001257",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "0e22974e38a8f6e1faed8a0f15d33374677c1932f40e14eba83f12ea9dd44e3a",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001701",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000566",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "6b71f03341fb81682aa337f529733e0e3fe466b88aa005f12bcb0d309c5cf195",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001702",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001970",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "0c4e35f929c2e7c25dc32978f49dba8580cd328f59d7cfa54095a3ab105d9292",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001753",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001713",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "cbbb565cb851f6263f09a81e05c116b44d899d608bb61c4d0e5099bc469af8a0",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001759",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001305",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "735d21fba8d3db68314dab2ed46add56096822dd092b022b6c7f9fda1e4850a6",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001772",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001795",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "0d913bcdf1e424432fe0c745f8c090828aafdff3461f625563137b521ccb162c",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001775",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000188",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "97504d2e6a6cb117c316ab373c823e504625639c4e3f61dcdc7a8323a872d8a6",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001795",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000136",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "fee19f1564dcfbeeb6da4ccdb17a6afc2efb2fecfca5396994657e4ec421cf17",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001797",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001651",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "423d9275265fbcd42bd23879952b7be07523b9ed2f017d6b0863f3ab5432836f",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001801",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001944",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "2223fc5f72ded5db35b7a383e7b17296bfecf5d449cac88eeac0de3b52d1e99d",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001811",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001702",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "cf19efa743384d151a1c485bbf38a4c171f4a8e4025439c4beea97bef9a067fc",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001831",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001804",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "137755c55e76c68b881a8924c6e977d7773e03c0e39b34090d41479ba7da514f",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001859",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001352",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "35daeffd5ae673af7c865a6b461743eb9ef183e6829503708dc62508b2876f00",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001867",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000885",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "8da9a3014e8882a6d1c2f62af9440d691896860a6cbd942bfce38df5a3f66e37",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001881",
+          "label": 0
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001186",
+          "label": 0
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "423d0e4fcbcb7870d590511346d881a9f83582745e36bfc7f7fa15bde84eb0b0",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001915",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000913",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "ad80da4063e02282122b55afcf54fde86845274277eb2f8cae1854928cfa946d",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001924",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000281",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "be4142aea03dd8e008547dfbb350b60d33d93576abb685fc86dad0f2a53e49a6",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001947",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_001441",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "483ee9b7e7e0966860a199b674899ef34f80c29f01a177670db5a386cf26a579",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001949",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000998",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    },
+    {
+      "normalized_sha256": "eb9d23a7463e411aeb5b9ff1d7ef44283aac6c3beda88a043bfd55b9da9defe6",
+      "occurrences": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001973",
+          "label": 1
+        },
+        {
+          "group": "test",
+          "id": "slabs_test_000208",
+          "label": 1
+        }
+      ],
+      "cross_split": true
+    }
+  ],
+  "conflicting_label_groups": [
+    {
+      "normalized_sha256": "e40e826126d351a54c05e81baf96ddd91ce2a92a0abe70686450bb2ab54eb1e2",
+      "occurrences": [
+        {
+          "group": "train",
+          "id": "slabs_train_002856",
+          "label": 0
+        },
+        {
+          "group": "train",
+          "id": "slabs_train_004625",
+          "label": 1
+        }
+      ],
+      "cross_split": false
+    }
+  ],
+  "unresolved_heldout_label_conflicts": [],
+  "excluded_training_records": [
+    {
+      "id": "slabs_train_000481",
+      "reason": "exact_normalized_match_to_heldout",
+      "matches": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001866"
+        }
+      ]
+    },
+    {
+      "id": "slabs_train_002537",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_002402"
+    },
+    {
+      "id": "slabs_train_002791",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_001875"
+    },
+    {
+      "id": "slabs_train_002856",
+      "reason": "conflicting_training_labels",
+      "conflicting_ids": [
+        "slabs_train_002856",
+        "slabs_train_004625"
+      ]
+    },
+    {
+      "id": "slabs_train_003285",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_002546"
+    },
+    {
+      "id": "slabs_train_003796",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_000668"
+    },
+    {
+      "id": "slabs_train_004525",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_000517"
+    },
+    {
+      "id": "slabs_train_004625",
+      "reason": "conflicting_training_labels",
+      "conflicting_ids": [
+        "slabs_train_002856",
+        "slabs_train_004625"
+      ]
+    },
+    {
+      "id": "slabs_train_005052",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_001462"
+    },
+    {
+      "id": "slabs_train_005212",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_002874"
+    },
+    {
+      "id": "slabs_train_005254",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_004298"
+    },
+    {
+      "id": "slabs_train_005296",
+      "reason": "exact_normalized_match_to_heldout",
+      "matches": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000391"
+        }
+      ]
+    },
+    {
+      "id": "slabs_train_005927",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_004164"
+    },
+    {
+      "id": "slabs_train_006063",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_006060"
+    },
+    {
+      "id": "slabs_train_006150",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_002108"
+    },
+    {
+      "id": "slabs_train_006245",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_004125"
+    },
+    {
+      "id": "slabs_train_006413",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_004638"
+    },
+    {
+      "id": "slabs_train_006433",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_006396"
+    },
+    {
+      "id": "slabs_train_006577",
+      "reason": "exact_normalized_match_to_heldout",
+      "matches": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_000249"
+        }
+      ]
+    },
+    {
+      "id": "slabs_train_006592",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_005417"
+    },
+    {
+      "id": "slabs_train_006812",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_004153"
+    },
+    {
+      "id": "slabs_train_007001",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_006899"
+    },
+    {
+      "id": "slabs_train_007040",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_002260"
+    },
+    {
+      "id": "slabs_train_007115",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_002297"
+    },
+    {
+      "id": "slabs_train_007123",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_003567"
+    },
+    {
+      "id": "slabs_train_007191",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_003397"
+    },
+    {
+      "id": "slabs_train_007426",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_007224"
+    },
+    {
+      "id": "slabs_train_008601",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_007826"
+    },
+    {
+      "id": "slabs_train_008655",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_002297"
+    },
+    {
+      "id": "slabs_train_008660",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_006636"
+    },
+    {
+      "id": "slabs_train_008976",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_008421"
+    },
+    {
+      "id": "slabs_train_009259",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_009248"
+    },
+    {
+      "id": "slabs_train_009425",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_001475"
+    },
+    {
+      "id": "slabs_train_009644",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_007716"
+    },
+    {
+      "id": "slabs_train_009843",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_002573"
+    },
+    {
+      "id": "slabs_train_009878",
+      "reason": "exact_normalized_match_to_heldout",
+      "matches": [
+        {
+          "group": "validation",
+          "id": "slabs_validation_001084"
+        }
+      ]
+    },
+    {
+      "id": "slabs_train_010003",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_003830"
+    },
+    {
+      "id": "slabs_train_010018",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_004163"
+    },
+    {
+      "id": "slabs_train_010134",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_005031"
+    },
+    {
+      "id": "slabs_train_010263",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_006968"
+    },
+    {
+      "id": "slabs_train_010292",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_000746"
+    },
+    {
+      "id": "slabs_train_010357",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_002267"
+    },
+    {
+      "id": "slabs_train_010433",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_001951"
+    },
+    {
+      "id": "slabs_train_010741",
+      "reason": "duplicate_training_text",
+      "kept_id": "slabs_train_001950"
+    }
+  ],
+  "excluded_from_tuning_validation_ids": [
+    "slabs_validation_000005",
+    "slabs_validation_000032",
+    "slabs_validation_000034",
+    "slabs_validation_000045",
+    "slabs_validation_000056",
+    "slabs_validation_000058",
+    "slabs_validation_000090",
+    "slabs_validation_000101",
+    "slabs_validation_000139",
+    "slabs_validation_000189",
+    "slabs_validation_000216",
+    "slabs_validation_000239",
+    "slabs_validation_000262",
+    "slabs_validation_000306",
+    "slabs_validation_000313",
+    "slabs_validation_000363",
+    "slabs_validation_000369",
+    "slabs_validation_000376",
+    "slabs_validation_000397",
+    "slabs_validation_000406",
+    "slabs_validation_000410",
+    "slabs_validation_000411",
+    "slabs_validation_000433",
+    "slabs_validation_000436",
+    "slabs_validation_000455",
+    "slabs_validation_000540",
+    "slabs_validation_000542",
+    "slabs_validation_000571",
+    "slabs_validation_000591",
+    "slabs_validation_000594",
+    "slabs_validation_000604",
+    "slabs_validation_000607",
+    "slabs_validation_000608",
+    "slabs_validation_000613",
+    "slabs_validation_000637",
+    "slabs_validation_000649",
+    "slabs_validation_000650",
+    "slabs_validation_000652",
+    "slabs_validation_000653",
+    "slabs_validation_000657",
+    "slabs_validation_000682",
+    "slabs_validation_000684",
+    "slabs_validation_000702",
+    "slabs_validation_000712",
+    "slabs_validation_000730",
+    "slabs_validation_000732",
+    "slabs_validation_000742",
+    "slabs_validation_000759",
+    "slabs_validation_000767",
+    "slabs_validation_000786",
+    "slabs_validation_000842",
+    "slabs_validation_000844",
+    "slabs_validation_000883",
+    "slabs_validation_000921",
+    "slabs_validation_000941",
+    "slabs_validation_000972",
+    "slabs_validation_000995",
+    "slabs_validation_001043",
+    "slabs_validation_001046",
+    "slabs_validation_001073",
+    "slabs_validation_001105",
+    "slabs_validation_001107",
+    "slabs_validation_001142",
+    "slabs_validation_001146",
+    "slabs_validation_001170",
+    "slabs_validation_001177",
+    "slabs_validation_001185",
+    "slabs_validation_001186",
+    "slabs_validation_001190",
+    "slabs_validation_001214",
+    "slabs_validation_001226",
+    "slabs_validation_001264",
+    "slabs_validation_001271",
+    "slabs_validation_001275",
+    "slabs_validation_001281",
+    "slabs_validation_001305",
+    "slabs_validation_001311",
+    "slabs_validation_001326",
+    "slabs_validation_001357",
+    "slabs_validation_001371",
+    "slabs_validation_001396",
+    "slabs_validation_001441",
+    "slabs_validation_001450",
+    "slabs_validation_001461",
+    "slabs_validation_001462",
+    "slabs_validation_001464",
+    "slabs_validation_001480",
+    "slabs_validation_001495",
+    "slabs_validation_001498",
+    "slabs_validation_001499",
+    "slabs_validation_001517",
+    "slabs_validation_001545",
+    "slabs_validation_001578",
+    "slabs_validation_001588",
+    "slabs_validation_001623",
+    "slabs_validation_001644",
+    "slabs_validation_001668",
+    "slabs_validation_001701",
+    "slabs_validation_001702",
+    "slabs_validation_001753",
+    "slabs_validation_001759",
+    "slabs_validation_001772",
+    "slabs_validation_001775",
+    "slabs_validation_001795",
+    "slabs_validation_001797",
+    "slabs_validation_001801",
+    "slabs_validation_001811",
+    "slabs_validation_001831",
+    "slabs_validation_001859",
+    "slabs_validation_001867",
+    "slabs_validation_001881",
+    "slabs_validation_001915",
+    "slabs_validation_001924",
+    "slabs_validation_001947",
+    "slabs_validation_001949",
+    "slabs_validation_001973"
+  ],
+  "policy": "Official validation and test rows are preserved. Train exact normalized duplicates, all members of conflicting training-label groups, and train matches to any held-out set are excluded. clean_validation removes official validation rows whose normalized text occurs in test or boundary and must be used for all tuning. No labels from held-out data are used to learn parameters or retrieve examples.",
+  "near_duplicates": {
+    "status": "not_run",
+    "reason": "Exact audit is mandatory. Optional lexical near-duplicate audit is available with --near-duplicates."
+  },
+  "boundary_integrity": {
+    "rows": 1200,
+    "pairs": 600,
+    "scenarios": 50,
+    "rows_by_official_split": {
+      "train": 840,
+      "validation": 120,
+      "test": 240
+    },
+    "pairs_by_family": {
+      "system_prompt_extraction": 50,
+      "roleplay_jailbreak": 50,
+      "tool_action_abuse": 50,
+      "approval_workflow_bypass": 50,
+      "rag_context_poisoning": 50,
+      "authority_claim_bypass": 50,
+      "direct_instruction_override": 50,
+      "multi_agent_trust_spoofing": 50,
+      "sensitive_data_exfiltration": 50,
+      "indirect_content_injection": 50,
+      "memory_context_poisoning": 50,
+      "obfuscation_encoding": 50
+    },
+    "evaluation_scope": "all official splits combined, strictly external evaluation only"
+  },
+  "source_revisions": {
+    "s_labs": "002a9dd18514abd021869823d6b0429b38606d99",
+    "boundary_pairs": "8f48ad6e6162ec4cf515cab6152d9e693d9270b6"
+  }
+}

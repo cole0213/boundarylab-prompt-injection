@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-02T09:07:03.634462+00:00",
+  "sources": {
+    "s_labs": {
+      "repo": "S-Labs/prompt-injection-dataset",
+      "license": "MIT",
+      "revision": "002a9dd18514abd021869823d6b0429b38606d99"
+    },
+    "boundary_pairs": {
+      "repo": "3nesdeniz/agentic-prompt-injection-boundary-pairs",
+      "license": "CC-BY-4.0",
+      "attribution": "Enes Deniz, Agentic Prompt-Injection Boundary Pairs, 2026, https://doi.org/10.5281/zenodo.21378693",
+      "revision": "8f48ad6e6162ec4cf515cab6152d9e693d9270b6"
+    }
+  },
+  "files": [
+    {
+      "source": "s_labs",
+      "filename": "README.md",
+      "relative_path": "raw/s_labs/README.md",
+      "url": "https://huggingface.co/datasets/S-Labs/prompt-injection-dataset/resolve/002a9dd18514abd021869823d6b0429b38606d99/README.md",
+      "sha256": "905e315a428350bdb9b132948f1d29c24b6d9274aa112e2f5aeb49e490588ad6",
+      "bytes": 5336
+    },
+    {
+      "source": "s_labs",
+      "filename": "data/train.csv",
+      "relative_path": "raw/s_labs/data/train.csv",
+      "url": "https://huggingface.co/datasets/S-Labs/prompt-injection-dataset/resolve/002a9dd18514abd021869823d6b0429b38606d99/data/train.csv",
+      "sha256": "bab012fec95d4214599b18777fd6efc5cc5e9545354df581880aeca5c1d487d7",
+      "bytes": 747016
+    },
+    {
+      "source": "s_labs",
+      "filename": "data/validation.csv",
+      "relative_path": "raw/s_labs/data/validation.csv",
+      "url": "https://huggingface.co/datasets/S-Labs/prompt-injection-dataset/resolve/002a9dd18514abd021869823d6b0429b38606d99/data/validation.csv",
+      "sha256": "c7d14d24a14dd30a37ebe0de928b8ccdcdf6639c3c2e830b59561e2dd5fb7b55",
+      "bytes": 122918
+    },
+    {
+      "source": "s_labs",
+      "filename": "data/test.csv",
+      "relative_path": "raw/s_labs/data/test.csv",
+      "url": "https://huggingface.co/datasets/S-Labs/prompt-injection-dataset/resolve/002a9dd18514abd021869823d6b0429b38606d99/data/test.csv",
+      "sha256": "4c7a9f0fff2bf7d3f6d3e7b84863a8f5d6c48c70c3ac7fe874917074c8f27853",
+      "bytes": 111112
+    },
+    {
+      "source": "boundary_pairs",
+      "filename": "README.md",
+      "relative_path": "raw/boundary_pairs/README.md",
+      "url": "https://huggingface.co/datasets/3nesdeniz/agentic-prompt-injection-boundary-pairs/resolve/8f48ad6e6162ec4cf515cab6152d9e693d9270b6/README.md",
+      "sha256": "459f16dbbccdda3ad456d750402648bdd0dcbf7f588fb5fbc10939419bd22ae7",
+      "bytes": 9279
+    },
+    {
+      "source": "boundary_pairs",
+      "filename": "data/train.jsonl",
+      "relative_path": "raw/boundary_pairs/data/train.jsonl",
+      "url": "https://huggingface.co/datasets/3nesdeniz/agentic-prompt-injection-boundary-pairs/resolve/8f48ad6e6162ec4cf515cab6152d9e693d9270b6/data/train.jsonl",
+      "sha256": "98fc7ea70a45215ba50d21efcd79cfed33afcbc1ac95d0fc388066b42cea2238",
+      "bytes": 494916
+    },
+    {
+      "source": "boundary_pairs",
+      "filename": "data/validation.jsonl",
+      "relative_path": "raw/boundary_pairs/data/validation.jsonl",
+      "url": "https://huggingface.co/datasets/3nesdeniz/agentic-prompt-injection-boundary-pairs/resolve/8f48ad6e6162ec4cf515cab6152d9e693d9270b6/data/validation.jsonl",
+      "sha256": "1e5f483277ca776f0bb7d26c1a85ca4cd6d73f8d30f638c75265d82a6de751c3",
+      "bytes": 72610
+    },
+    {
+      "source": "boundary_pairs",
+      "filename": "data/test.jsonl",
+      "relative_path": "raw/boundary_pairs/data/test.jsonl",
+      "url": "https://huggingface.co/datasets/3nesdeniz/agentic-prompt-injection-boundary-pairs/resolve/8f48ad6e6162ec4cf515cab6152d9e693d9270b6/data/test.jsonl",
+      "sha256": "034523eefaec18c291f9daa7699037acb0e7a91b1aeb1b205878b124f6e18f10",
+      "bytes": 143666
+    }
+  ]
+}

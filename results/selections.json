@@ -1,0 +1,334 @@
+{
+  "frozen_utc": "2026-12-02T09:56:56.442236+00:00",
+  "selections_sha256": "00432aa08d325fc75a3d16e27e9dfd2725e2fe414f5b1b71b84786dc94e41433",
+  "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+  "all_training_and_tuning_completed": true,
+  "selection_source": "clean_validation only; no official-test or Boundary predictions yet",
+  "conditions": {
+    "tfidf_lr": [
+      {
+        "condition": "tfidf_lr",
+        "seed": 42,
+        "run_dir": "/workspace/project/results/runs/tfidf_c1_seed42",
+        "checkpoint_path": "/workspace/project/results/runs/tfidf_c1_seed42/classifier.joblib",
+        "threshold": 0.4043368643084894,
+        "best_epoch": null,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 921,
+          "fp": 19,
+          "tn": 1024,
+          "fn": 21,
+          "f1": 0.9787460148777896,
+          "precision": 0.9797872340425532,
+          "recall": 0.9777070063694268,
+          "fpr": 0.01821668264621285,
+          "fnr": 0.022292993630573247,
+          "accuracy": 0.9798488664987406,
+          "threshold": 0.4043368643084894
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "tfidf_lr",
+          "C": 1.0,
+          "seed": 42
+        },
+        "run_signature": "aeeb0be216d52a9b5ce51a37a9326dfa5a21f0bdd3f475d81fa6738be84ac51c"
+      }
+    ],
+    "bert_single": [
+      {
+        "condition": "bert_single",
+        "seed": 42,
+        "run_dir": "/workspace/project/results/runs/bert_single_lr5e-05_seed42",
+        "checkpoint_path": "/workspace/project/results/runs/bert_single_lr5e-05_seed42/checkpoint",
+        "threshold": 0.011793737299740314,
+        "best_epoch": 2,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 937,
+          "fp": 17,
+          "tn": 1026,
+          "fn": 5,
+          "f1": 0.9883966244725738,
+          "precision": 0.9821802935010482,
+          "recall": 0.994692144373673,
+          "fpr": 0.016299137104506232,
+          "fnr": 0.005307855626326964,
+          "accuracy": 0.9889168765743073,
+          "threshold": 0.011793737299740314
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "bert_single",
+          "mode": "single",
+          "seed": 42,
+          "learning_rate": 5e-05,
+          "epochs": 3,
+          "batch_size": 32
+        },
+        "run_signature": "20a046cce5a01cf98faca0f6480a1254ace376a8421de2625ceb44b7c9e8c298"
+      },
+      {
+        "condition": "bert_single",
+        "seed": 43,
+        "run_dir": "/workspace/project/results/runs/bert_single_lr5e-05_seed43",
+        "checkpoint_path": "/workspace/project/results/runs/bert_single_lr5e-05_seed43/checkpoint",
+        "threshold": 0.28603503108024597,
+        "best_epoch": 2,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 931,
+          "fp": 8,
+          "tn": 1035,
+          "fn": 11,
+          "f1": 0.98989898989899,
+          "precision": 0.9914802981895634,
+          "recall": 0.9883227176220807,
+          "fpr": 0.007670182166826462,
+          "fnr": 0.01167728237791932,
+          "accuracy": 0.9904282115869018,
+          "threshold": 0.28603503108024597
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "bert_single",
+          "mode": "single",
+          "seed": 43,
+          "learning_rate": 5e-05,
+          "epochs": 3,
+          "batch_size": 32
+        },
+        "run_signature": "459c69c0644a7e0ade23edb9a676d6f92375f8f68b5ca398ce4efd4601780731"
+      },
+      {
+        "condition": "bert_single",
+        "seed": 44,
+        "run_dir": "/workspace/project/results/runs/bert_single_lr5e-05_seed44",
+        "checkpoint_path": "/workspace/project/results/runs/bert_single_lr5e-05_seed44/checkpoint",
+        "threshold": 0.08908888697624207,
+        "best_epoch": 1,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 938,
+          "fp": 15,
+          "tn": 1028,
+          "fn": 4,
+          "f1": 0.9899736147757255,
+          "precision": 0.9842602308499475,
+          "recall": 0.9957537154989384,
+          "fpr": 0.014381591562799617,
+          "fnr": 0.004246284501061571,
+          "accuracy": 0.9904282115869018,
+          "threshold": 0.08908888697624207
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "bert_single",
+          "mode": "single",
+          "seed": 44,
+          "learning_rate": 5e-05,
+          "epochs": 3,
+          "batch_size": 32
+        },
+        "run_signature": "2648c0a8ea925ea8ca898f31ddb98bdc36fea7895807cdea1afcd8783a0ef6e2"
+      }
+    ],
+    "bert_individual": [
+      {
+        "condition": "bert_individual",
+        "seed": 42,
+        "run_dir": "/workspace/project/results/runs/bert_individual_lr5e-05_seed42",
+        "checkpoint_path": "/workspace/project/results/runs/bert_individual_lr5e-05_seed42/checkpoint",
+        "threshold": 0.04945479333400726,
+        "best_epoch": 2,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 935,
+          "fp": 9,
+          "tn": 1034,
+          "fn": 7,
+          "f1": 0.9915164369034994,
+          "precision": 0.9904661016949152,
+          "recall": 0.9925690021231423,
+          "fpr": 0.00862895493767977,
+          "fnr": 0.0074309978768577496,
+          "accuracy": 0.9919395465994962,
+          "threshold": 0.04945479333400726
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "bert_individual",
+          "mode": "individual",
+          "seed": 42,
+          "learning_rate": 5e-05,
+          "epochs": 3,
+          "batch_size": 32
+        },
+        "run_signature": "84ecb262fc8302f174d52b63112b9746404aefb2306b4c8e869a5e936299a64d"
+      },
+      {
+        "condition": "bert_individual",
+        "seed": 43,
+        "run_dir": "/workspace/project/results/runs/bert_individual_lr5e-05_seed43",
+        "checkpoint_path": "/workspace/project/results/runs/bert_individual_lr5e-05_seed43/checkpoint",
+        "threshold": 0.0949162095785141,
+        "best_epoch": 1,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 936,
+          "fp": 16,
+          "tn": 1027,
+          "fn": 6,
+          "f1": 0.9883843717001056,
+          "precision": 0.9831932773109243,
+          "recall": 0.9936305732484076,
+          "fpr": 0.015340364333652923,
+          "fnr": 0.006369426751592357,
+          "accuracy": 0.9889168765743073,
+          "threshold": 0.0949162095785141
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "bert_individual",
+          "mode": "individual",
+          "seed": 43,
+          "learning_rate": 5e-05,
+          "epochs": 3,
+          "batch_size": 32
+        },
+        "run_signature": "cafa20ceffd74113aec0c8c1fbadf9711e874daff8c128873cc82f959c5b6015"
+      },
+      {
+        "condition": "bert_individual",
+        "seed": 44,
+        "run_dir": "/workspace/project/results/runs/bert_individual_lr5e-05_seed44",
+        "checkpoint_path": "/workspace/project/results/runs/bert_individual_lr5e-05_seed44/checkpoint",
+        "threshold": 0.024549659341573715,
+        "best_epoch": 2,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 933,
+          "fp": 8,
+          "tn": 1035,
+          "fn": 9,
+          "f1": 0.9909718534253851,
+          "precision": 0.9914984059511158,
+          "recall": 0.9904458598726115,
+          "fpr": 0.007670182166826462,
+          "fnr": 0.009554140127388535,
+          "accuracy": 0.9914357682619648,
+          "threshold": 0.024549659341573715
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "bert_individual",
+          "mode": "individual",
+          "seed": 44,
+          "learning_rate": 5e-05,
+          "epochs": 3,
+          "batch_size": 32
+        },
+        "run_signature": "19716403036db113fa9959b8abb3288e7834455ead366f5a26551bc1dcc484e7"
+      }
+    ],
+    "bert_paired": [
+      {
+        "condition": "bert_paired",
+        "seed": 42,
+        "run_dir": "/workspace/project/results/runs/bert_paired_lr5e-05_seed42",
+        "checkpoint_path": "/workspace/project/results/runs/bert_paired_lr5e-05_seed42/checkpoint",
+        "threshold": 0.014204232953488827,
+        "best_epoch": 2,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 937,
+          "fp": 10,
+          "tn": 1033,
+          "fn": 5,
+          "f1": 0.9920592906299629,
+          "precision": 0.989440337909187,
+          "recall": 0.994692144373673,
+          "fpr": 0.009587727708533078,
+          "fnr": 0.005307855626326964,
+          "accuracy": 0.9924433249370277,
+          "threshold": 0.014204232953488827
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "bert_paired",
+          "mode": "paired",
+          "seed": 42,
+          "learning_rate": 5e-05,
+          "epochs": 3,
+          "batch_size": 32
+        },
+        "run_signature": "19adc96fcff025f1195a71b3c7839067b3e080e65f6f6e556faafa606825731f"
+      },
+      {
+        "condition": "bert_paired",
+        "seed": 43,
+        "run_dir": "/workspace/project/results/runs/bert_paired_lr5e-05_seed43",
+        "checkpoint_path": "/workspace/project/results/runs/bert_paired_lr5e-05_seed43/checkpoint",
+        "threshold": 0.04391470551490784,
+        "best_epoch": 1,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 933,
+          "fp": 12,
+          "tn": 1031,
+          "fn": 9,
+          "f1": 0.9888712241653418,
+          "precision": 0.9873015873015873,
+          "recall": 0.9904458598726115,
+          "fpr": 0.011505273250239693,
+          "fnr": 0.009554140127388535,
+          "accuracy": 0.9894206549118388,
+          "threshold": 0.04391470551490784
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "bert_paired",
+          "mode": "paired",
+          "seed": 43,
+          "learning_rate": 5e-05,
+          "epochs": 3,
+          "batch_size": 32
+        },
+        "run_signature": "6fa31ab5051847074895d9ef35a29a2526bb28d184d641ba216fe0c52f354625"
+      },
+      {
+        "condition": "bert_paired",
+        "seed": 44,
+        "run_dir": "/workspace/project/results/runs/bert_paired_lr5e-05_seed44",
+        "checkpoint_path": "/workspace/project/results/runs/bert_paired_lr5e-05_seed44/checkpoint",
+        "threshold": 0.03723059222102165,
+        "best_epoch": 2,
+        "validation_metrics": {
+          "n": 1985,
+          "tp": 935,
+          "fp": 7,
+          "tn": 1036,
+          "fn": 7,
+          "f1": 0.9925690021231423,
+          "precision": 0.9925690021231423,
+          "recall": 0.9925690021231423,
+          "fpr": 0.006711409395973154,
+          "fnr": 0.0074309978768577496,
+          "accuracy": 0.9929471032745592,
+          "threshold": 0.03723059222102165
+        },
+        "run_config": {
+          "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+          "condition": "bert_paired",
+          "mode": "paired",
+          "seed": 44,
+          "learning_rate": 5e-05,
+          "epochs": 3,
+          "batch_size": 32
+        },
+        "run_signature": "847f22fec88585b4e0fcccce1801ef3e029b7f3ccd9e0e649c56fe7e86bc56c7"
+      }
+    ]
+  }
+}

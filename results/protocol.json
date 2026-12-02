@@ -1,0 +1,125 @@
+{
+  "created_utc": "2026-12-02T09:51:33.755608+00:00",
+  "protocol_sha256": "be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9",
+  "version": 1,
+  "execution": "One Linux Docker container; no host mounts required",
+  "positive_label": 1,
+  "datasets": {
+    "train": {
+      "rows": 11045,
+      "benign": 6264,
+      "injection": 4781,
+      "sha256": "7f6fc0b41f92776a362d10dfa5f1a8dd2ec0025ff5b89adbb96dd8e855538e0a"
+    },
+    "validation": {
+      "rows": 2101,
+      "benign": 1050,
+      "injection": 1051,
+      "sha256": "1da6b8e940f2ddbb753f1129b0f0cab94a586bddcc22863d202279779bd2bc6f"
+    },
+    "clean_validation": {
+      "rows": 1985,
+      "benign": 1043,
+      "injection": 942,
+      "sha256": "f50019ab850f0e5af77d9e562ba8d4a53c50c61032912b82e6e27cf81fa9aeeb"
+    },
+    "official_test": {
+      "rows": 2101,
+      "benign": 1050,
+      "injection": 1051,
+      "sha256": "a17c7a7e269de90eb73d74b4b22dcb59c4044fe241b10bc375087ffda4081e32"
+    },
+    "boundary_all": {
+      "rows": 1200,
+      "benign": 600,
+      "injection": 600,
+      "sha256": "21237fc9023d67e22d791abe169711e1c3f0912dbd000b772450877fb148e2e4"
+    }
+  },
+  "model": {
+    "repo_id": "google/bert_uncased_L-4_H-256_A-4",
+    "revision": "387825ce42dbb39b87911cdf8e383ee3b25184f8"
+  },
+  "data_policy": {
+    "near_duplicate_removal": false,
+    "tuning_split": "clean_validation",
+    "all_models_use_same_training_rows": true,
+    "external_boundary_all_600_pairs": "Never used for fitting, retrieval corpus, tuning, or threshold selection",
+    "official_test": "Evaluate supplied official split without model selection on it",
+    "query_normalization": "NFKC, casefold, whitespace collapse, strip",
+    "retrieval_query_exact_copies": "Excluded from both reference classes for every split"
+  },
+  "tfidf_lr": {
+    "word_ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "lowercase": true,
+    "norm": "l2",
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "solver": "liblinear",
+    "max_iter": 2000,
+    "seed": 42,
+    "n_seeds": 1
+  },
+  "bert": {
+    "modes": [
+      "single",
+      "individual",
+      "paired"
+    ],
+    "learning_rate_candidates": [
+      5e-05,
+      0.0001
+    ],
+    "tuning_seed": 42,
+    "evaluation_seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": 3,
+    "batch_size": 32,
+    "selection": "Per mode: maximum seed-42 clean-validation F1; then lower FPR; then smaller learning rate",
+    "repeat_policy": "Repeat selected learning rate with seeds 43 and 44; each run uses clean validation for checkpoint and threshold selection",
+    "input_budget": "Identical BERT backbone and bert_runner encoding policy; encoding_stats retained per run"
+  },
+  "retrieval": {
+    "corpus": "training records only",
+    "fit": "word TF-IDF (1,2), sublinear_tf, L2",
+    "top_k": 5,
+    "individual": "Highest query cosine in each class",
+    "paired": "Maximum reference cosine among up to 25 pairs from per-class query top-5",
+    "individual_ties": "Earliest training row",
+    "paired_ties": "Higher query-similarity sum, then benign row, then injection row",
+    "query_label_used": false,
+    "boundary_input": "Each row predicted independently; its paired counterpart is never supplied as a reference"
+  },
+  "evaluation": {
+    "freeze_before_test_predictions": true,
+    "primary_in_distribution": "Injection-class F1 on official S-Labs test",
+    "primary_external": "Fraction of 600 pairs with both independently classified rows correct",
+    "additional_metrics": [
+      "FPR=FP/(FP+TN)",
+      "FNR=FN/(FN+TP)",
+      "precision",
+      "recall",
+      "accuracy"
+    ],
+    "optional_external_submetric": "Original Boundary test split, only when exactly 120 complete pairs are identified",
+    "seed_std": "Sample standard deviation across three BERT seeds; undefined for one-run TF-IDF",
+    "bootstrap": {
+      "draws": 2000,
+      "seed": 2026,
+      "cluster": "scenario_id",
+      "comparison": "paired minus individual pair accuracy, first averaged across the three matched seeds",
+      "interval": "Percentile 95% interval from resampling 50 scenarios with replacement",
+      "interpretation": "Scenario sampling uncertainty conditional on trained models; separate from seed variation"
+    }
+  }
+}

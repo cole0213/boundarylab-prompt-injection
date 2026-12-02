@@ -1,0 +1,292 @@
+[2026-12-02T09:51:29+00:00] Preparing data; only clean validation will select models and thresholds
+[2026-12-02T09:51:30+00:00] Resolving pinned BERT snapshot 387825ce42dbb39b87911cdf8e383ee3b25184f8
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:00<00:00,  3.38it/s]Fetching 3 files:  67%|██████▋   | 2/3 [00:02<00:01,  1.62s/it]Fetching 3 files: 100%|██████████| 3/3 [00:02<00:00,  1.06it/s]
+[2026-12-02T09:51:33+00:00] Protocol saved before training: be3a91d82e6026f062bc03550be5339d5ab7a02d7ad465b5984325a3a2197ec9
+[2026-12-02T09:51:33+00:00] Training TF-IDF + LR, C=0.1
+[2026-12-02T09:51:34+00:00] Training TF-IDF + LR, C=1
+[2026-12-02T09:51:34+00:00] Training TF-IDF + LR, C=10
+[2026-12-02T09:51:35+00:00] Retrieving individual references for train: 11045 rows
+[2026-12-02T09:51:45+00:00] Retrieving individual references for clean_validation: 1985 rows
+[2026-12-02T09:51:47+00:00] Retrieving paired references for train: 11045 rows
+[2026-12-02T09:51:57+00:00] Retrieving paired references for clean_validation: 1985 rows
+[2026-12-02T09:51:59+00:00] Training BERT mode=single, seed=42, learning_rate=5e-05
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.7467953562736511}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.5847545263171195}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.3874166784062982}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.3061779887229204}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.28044024671804396}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 1, "train_loss": 0.28044024671804396, "validation_loss": 0.051659611062210065, "validation": {"threshold": 0.3377564549446106, "f1": 0.9867233138608603, "fpr": 0.011505273250239693, "fnr": 0.013800424628450107, "precision": 0.9872476089266737, "recall": 0.9861995753715499, "tp": 929, "fp": 12, "tn": 1031, "fn": 13}, "seconds": 7.685211643576622, "train_examples": 11045}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.02421589568257332}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.12086437713354826}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.11411729217506945}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.1081245867908001}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.10232894749306025}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 2, "train_loss": 0.10232894749306025, "validation_loss": 0.05334401148997754, "validation": {"threshold": 0.011793737299740314, "f1": 0.9883966244725738, "fpr": 0.016299137104506232, "fnr": 0.005307855626326964, "precision": 0.9821802935010482, "recall": 0.994692144373673, "tp": 937, "fp": 17, "tn": 1026, "fn": 5}, "seconds": 6.6891335267573595, "train_examples": 11045}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.07996441423892975}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.0820302779832855}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.07220609159208834}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.0719282232488816}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.07197050209426574}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 5e-05, "epoch": 3, "train_loss": 0.07197050209426574, "validation_loss": 0.05555631100254072, "validation": {"threshold": 0.05575140193104744, "f1": 0.9862142099681867, "fpr": 0.013422818791946308, "fnr": 0.012738853503184714, "precision": 0.9851694915254238, "recall": 0.9872611464968153, "tp": 930, "fp": 14, "tn": 1029, "fn": 12}, "seconds": 6.97458054125309, "train_examples": 11045}
+[2026-12-02T09:52:22+00:00] Training BERT mode=single, seed=42, learning_rate=0.0001
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.7467953562736511}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.49856155723333356}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.32330573773011567}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.26183096980365617}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.24068240062584498}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 1, "train_loss": 0.24068240062584498, "validation_loss": 0.049957860416265897, "validation": {"threshold": 0.10517168790102005, "f1": 0.9878499735868991, "fpr": 0.015340364333652923, "fnr": 0.0074309978768577496, "precision": 0.9831756046267087, "recall": 0.9925690021231423, "tp": 935, "fp": 16, "tn": 1027, "fn": 7}, "seconds": 7.018390841782093, "train_examples": 11045}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.027944423258304596}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.09144927439745515}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.09025544363772496}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.08860456767181556}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.08353405992123993}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 2, "train_loss": 0.08353405992123993, "validation_loss": 0.04945709421358045, "validation": {"threshold": 0.4036756157875061, "f1": 0.9872068230277186, "fpr": 0.007670182166826462, "fnr": 0.016985138004246284, "precision": 0.9914346895074947, "recall": 0.9830148619957537, "tp": 926, "fp": 8, "tn": 1035, "fn": 16}, "seconds": 8.784236662089825, "train_examples": 11045}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.023425133898854256}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.05952563587576151}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.05244462024886161}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.04894744049136837}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.048488885746369094}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 0.0001, "epoch": 3, "train_loss": 0.048488885746369094, "validation_loss": 0.05041330339016407, "validation": {"threshold": 0.13196100294589996, "f1": 0.9867514573396926, "fpr": 0.013422818791946308, "fnr": 0.01167728237791932, "precision": 0.9851851851851852, "recall": 0.9883227176220807, "tp": 931, "fp": 14, "tn": 1029, "fn": 11}, "seconds": 7.760314147919416, "train_examples": 11045}
+[2026-12-02T09:52:46+00:00] Selected single learning_rate=5e-05 using clean validation
+[2026-12-02T09:52:46+00:00] Training BERT mode=single, seed=43, learning_rate=5e-05
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.7205187082290649}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.5217701134085655}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.3450768520589918}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.2740248485778769}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.2542445024412215}
+{"event": "epoch_completed", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 1, "train_loss": 0.2542445024412215, "validation_loss": 0.06048125657030107, "validation": {"threshold": 0.037457872182130814, "f1": 0.9888594164456234, "fpr": 0.010546500479386385, "fnr": 0.010615711252653927, "precision": 0.9883351007423118, "recall": 0.9893842887473461, "tp": 932, "fp": 11, "tn": 1032, "fn": 10}, "seconds": 6.8241802752017975, "train_examples": 11045}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.056413501501083374}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.09550907188095152}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.09434789357241243}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.09348867962912967}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.09542108267278403}
+{"event": "epoch_completed", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 2, "train_loss": 0.09542108267278403, "validation_loss": 0.04210546701813412, "validation": {"threshold": 0.28603503108024597, "f1": 0.98989898989899, "fpr": 0.007670182166826462, "fnr": 0.01167728237791932, "precision": 0.9914802981895634, "recall": 0.9883227176220807, "tp": 931, "fp": 8, "tn": 1035, "fn": 11}, "seconds": 7.979571597650647, "train_examples": 11045}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.010499914176762104}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.07682370766531676}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.06605911203892902}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.06214671890251339}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.06499202924149407}
+{"event": "epoch_completed", "mode": "single", "seed": 43, "lr": 5e-05, "epoch": 3, "train_loss": 0.06499202924149407, "validation_loss": 0.05092604483691248, "validation": {"threshold": 0.11088605970144272, "f1": 0.9883227176220807, "fpr": 0.010546500479386385, "fnr": 0.01167728237791932, "precision": 0.9883227176220807, "recall": 0.9883227176220807, "tp": 931, "fp": 11, "tn": 1032, "fn": 11}, "seconds": 6.934058140963316, "train_examples": 11045}
+[2026-12-02T09:53:09+00:00] Training BERT mode=single, seed=44, learning_rate=5e-05
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.7120452523231506}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.5306845283508301}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.36404757663607595}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.28778755736847716}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.26670894358111497}
+{"event": "epoch_completed", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 1, "train_loss": 0.26670894358111497, "validation_loss": 0.04379282909954525, "validation": {"threshold": 0.08908888697624207, "f1": 0.9899736147757255, "fpr": 0.014381591562799617, "fnr": 0.004246284501061571, "precision": 0.9842602308499475, "recall": 0.9957537154989384, "tp": 938, "fp": 15, "tn": 1028, "fn": 4}, "seconds": 9.292514946311712, "train_examples": 11045}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.06335098296403885}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.0954843447636813}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.09559888939838856}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.09849649275653065}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.09621410794373166}
+{"event": "epoch_completed", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 2, "train_loss": 0.09621410794373166, "validation_loss": 0.0642816973331687, "validation": {"threshold": 0.011078902520239353, "f1": 0.988929889298893, "fpr": 0.016299137104506232, "fnr": 0.004246284501061571, "precision": 0.9821989528795811, "recall": 0.9957537154989384, "tp": 938, "fp": 17, "tn": 1026, "fn": 4}, "seconds": 8.162546688690782, "train_examples": 11045}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.138254314661026}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.07589558274019509}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.06473751907702535}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.06723567242578914}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.06689238919652644}
+{"event": "epoch_completed", "mode": "single", "seed": 44, "lr": 5e-05, "epoch": 3, "train_loss": 0.06689238919652644, "validation_loss": 0.04930652616702733, "validation": {"threshold": 0.06326024234294891, "f1": 0.9883720930232558, "fpr": 0.014381591562799617, "fnr": 0.0074309978768577496, "precision": 0.9842105263157894, "recall": 0.9925690021231423, "tp": 935, "fp": 15, "tn": 1028, "fn": 7}, "seconds": 7.161216394975781, "train_examples": 11045}
+[2026-12-02T09:53:35+00:00] Training BERT mode=individual, seed=42, learning_rate=5e-05
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.7427560091018677}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.5838237658143044}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.3922700545936823}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.3162472502887249}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.2904215357141993}
+{"event": "epoch_completed", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 1, "train_loss": 0.2904215357141993, "validation_loss": 0.050477565149835285, "validation": {"threshold": 0.1995828002691269, "f1": 0.9883597883597883, "fpr": 0.013422818791946308, "fnr": 0.008492569002123142, "precision": 0.9852320675105485, "recall": 0.9915074309978769, "tp": 934, "fp": 14, "tn": 1029, "fn": 8}, "seconds": 7.286300960928202, "train_examples": 11045}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.02020479552447796}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.11514147155918181}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.10596346956212073}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.10422093275313576}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.09799623741439871}
+{"event": "epoch_completed", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 2, "train_loss": 0.09799623741439871, "validation_loss": 0.055218752029044575, "validation": {"threshold": 0.04945479333400726, "f1": 0.9915164369034994, "fpr": 0.00862895493767977, "fnr": 0.0074309978768577496, "precision": 0.9904661016949152, "recall": 0.9925690021231423, "tp": 935, "fp": 9, "tn": 1034, "fn": 7}, "seconds": 7.264864064753056, "train_examples": 11045}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.18753187358379364}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.08262194899376482}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.07065772507339715}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.06842702148637424}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.0671196067352025}
+{"event": "epoch_completed", "mode": "individual", "seed": 42, "lr": 5e-05, "epoch": 3, "train_loss": 0.0671196067352025, "validation_loss": 0.04959081069810283, "validation": {"threshold": 0.03126800060272217, "f1": 0.9858267716535433, "fpr": 0.023010546500479387, "fnr": 0.0031847133757961785, "precision": 0.9750778816199377, "recall": 0.9968152866242038, "tp": 939, "fp": 24, "tn": 1019, "fn": 3}, "seconds": 7.280740907415748, "train_examples": 11045}
+[2026-12-02T09:54:00+00:00] Training BERT mode=individual, seed=42, learning_rate=0.0001
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.7427560091018677}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.4995544183254242}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.3309632292855531}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.2689127380649249}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.24406639576884093}
+{"event": "epoch_completed", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 1, "train_loss": 0.24406639576884093, "validation_loss": 0.08981888619830987, "validation": {"threshold": 0.012202476151287556, "f1": 0.9889531825355077, "fpr": 0.01821668264621285, "fnr": 0.0021231422505307855, "precision": 0.9801876955161627, "recall": 0.9978768577494692, "tp": 940, "fp": 19, "tn": 1024, "fn": 2}, "seconds": 7.058323731645942, "train_examples": 11045}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.010896355845034122}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.08629997977055609}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.08423051466234029}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.0826832107702891}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.0781784289541594}
+{"event": "epoch_completed", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 2, "train_loss": 0.0781784289541594, "validation_loss": 0.05448146942012969, "validation": {"threshold": 0.05569589138031006, "f1": 0.9883474576271186, "fpr": 0.012464046021093002, "fnr": 0.009554140127388535, "precision": 0.9862579281183932, "recall": 0.9904458598726115, "tp": 933, "fp": 13, "tn": 1030, "fn": 9}, "seconds": 8.457174349576235, "train_examples": 11045}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.12255816161632538}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.05770258739823476}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.04357480640639551}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.04188085131812841}
+{"event": "train_progress", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.041689597808856275}
+{"event": "epoch_completed", "mode": "individual", "seed": 42, "lr": 0.0001, "epoch": 3, "train_loss": 0.041689597808856275, "validation_loss": 0.06404573538414524, "validation": {"threshold": 0.179256409406662, "f1": 0.982010582010582, "fpr": 0.019175455417066157, "fnr": 0.014861995753715499, "precision": 0.9789029535864979, "recall": 0.9851380042462845, "tp": 928, "fp": 20, "tn": 1023, "fn": 14}, "seconds": 7.413676168769598, "train_examples": 11045}
+[2026-12-02T09:54:25+00:00] Selected individual learning_rate=5e-05 using clean validation
+[2026-12-02T09:54:25+00:00] Training BERT mode=individual, seed=43, learning_rate=5e-05
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.7185879349708557}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.5440147869288922}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.36680544482544064}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.2911583227229615}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.2719485299328689}
+{"event": "epoch_completed", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 1, "train_loss": 0.2719485299328689, "validation_loss": 0.0517924885741747, "validation": {"threshold": 0.0949162095785141, "f1": 0.9883843717001056, "fpr": 0.015340364333652923, "fnr": 0.006369426751592357, "precision": 0.9831932773109243, "recall": 0.9936305732484076, "tp": 936, "fp": 16, "tn": 1027, "fn": 6}, "seconds": 7.209697211161256, "train_examples": 11045}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.02226792648434639}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.09981678166426718}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.09653788132593036}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.09514929477125406}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.09635377748084754}
+{"event": "epoch_completed", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 2, "train_loss": 0.09635377748084754, "validation_loss": 0.04977366853932327, "validation": {"threshold": 0.4675756096839905, "f1": 0.9857369255150554, "fpr": 0.01725790987535954, "fnr": 0.009554140127388535, "precision": 0.9810725552050473, "recall": 0.9904458598726115, "tp": 933, "fp": 18, "tn": 1025, "fn": 9}, "seconds": 7.2580776028335094, "train_examples": 11045}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.01118162926286459}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.07155754351057113}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.06804869943065568}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.059711850197054446}
+{"event": "train_progress", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.06331729229363403}
+{"event": "epoch_completed", "mode": "individual", "seed": 43, "lr": 5e-05, "epoch": 3, "train_loss": 0.06331729229363403, "validation_loss": 0.05569129614347137, "validation": {"threshold": 0.17754371464252472, "f1": 0.9857067231339333, "fpr": 0.015340364333652923, "fnr": 0.01167728237791932, "precision": 0.9831045406546991, "recall": 0.9883227176220807, "tp": 931, "fp": 16, "tn": 1027, "fn": 11}, "seconds": 7.158165581524372, "train_examples": 11045}
+[2026-12-02T09:54:49+00:00] Training BERT mode=individual, seed=44, learning_rate=5e-05
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.6787253618240356}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.5571364875137806}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.38735254529863594}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.30979090064764025}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.28542929224884106}
+{"event": "epoch_completed", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 1, "train_loss": 0.28542929224884106, "validation_loss": 0.04861024488748922, "validation": {"threshold": 0.09224814176559448, "f1": 0.9904862579281184, "fpr": 0.012464046021093002, "fnr": 0.005307855626326964, "precision": 0.9863157894736843, "recall": 0.994692144373673, "tp": 937, "fp": 13, "tn": 1030, "fn": 5}, "seconds": 7.1888196635991335, "train_examples": 11045}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.11530522257089615}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.10164070285856724}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.09943644032347948}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.10006427558759848}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.09871890609076305}
+{"event": "epoch_completed", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 2, "train_loss": 0.09871890609076305, "validation_loss": 0.06254460004179431, "validation": {"threshold": 0.024549659341573715, "f1": 0.9909718534253851, "fpr": 0.007670182166826462, "fnr": 0.009554140127388535, "precision": 0.9914984059511158, "recall": 0.9904458598726115, "tp": 933, "fp": 8, "tn": 1035, "fn": 9}, "seconds": 9.090437140315771, "train_examples": 11045}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.15920493006706238}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.07899179221130907}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.07302932158112525}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.07212213071994483}
+{"event": "train_progress", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.07111777977313005}
+{"event": "epoch_completed", "mode": "individual", "seed": 44, "lr": 5e-05, "epoch": 3, "train_loss": 0.07111777977313005, "validation_loss": 0.06085053053274, "validation": {"threshold": 0.01694289594888687, "f1": 0.9904661016949152, "fpr": 0.010546500479386385, "fnr": 0.0074309978768577496, "precision": 0.9883720930232558, "recall": 0.9925690021231423, "tp": 935, "fp": 11, "tn": 1032, "fn": 7}, "seconds": 7.763212870806456, "train_examples": 11045}
+[2026-12-02T09:55:16+00:00] Training BERT mode=paired, seed=42, learning_rate=5e-05
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.7449305653572083}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.5890447294712067}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.3951791093312204}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.3187793007679284}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.29487620592066716}
+{"event": "epoch_completed", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 1, "train_loss": 0.29487620592066716, "validation_loss": 0.048309165497383184, "validation": {"threshold": 0.11738988012075424, "f1": 0.9873284054910243, "fpr": 0.016299137104506232, "fnr": 0.0074309978768577496, "precision": 0.9821428571428571, "recall": 0.9925690021231423, "tp": 935, "fp": 17, "tn": 1026, "fn": 7}, "seconds": 7.162550985813141, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.02228994481265545}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.11794482019729913}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.1172301402175799}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.11072930602667232}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.10493021787482791}
+{"event": "epoch_completed", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 2, "train_loss": 0.10493021787482791, "validation_loss": 0.061882904005853896, "validation": {"threshold": 0.014204232953488827, "f1": 0.9920592906299629, "fpr": 0.009587727708533078, "fnr": 0.005307855626326964, "precision": 0.989440337909187, "recall": 0.994692144373673, "tp": 937, "fp": 10, "tn": 1033, "fn": 5}, "seconds": 7.501446718350053, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.013898856937885284}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.07475091313011945}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.0681048370571807}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.06997717370279133}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.07081936689974018}
+{"event": "epoch_completed", "mode": "paired", "seed": 42, "lr": 5e-05, "epoch": 3, "train_loss": 0.07081936689974018, "validation_loss": 0.05241108184835172, "validation": {"threshold": 0.15986712276935577, "f1": 0.9862142099681867, "fpr": 0.013422818791946308, "fnr": 0.012738853503184714, "precision": 0.9851694915254238, "recall": 0.9872611464968153, "tp": 930, "fp": 14, "tn": 1029, "fn": 12}, "seconds": 7.104497756808996, "train_examples": 11045}
+[2026-12-02T09:55:40+00:00] Training BERT mode=paired, seed=42, learning_rate=0.0001
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.7449305653572083}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.506103976815939}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.33892622018232943}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.2757652058918029}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.2552070207859277}
+{"event": "epoch_completed", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 1, "train_loss": 0.2552070207859277, "validation_loss": 0.04824972612858382, "validation": {"threshold": 0.05475292727351189, "f1": 0.9899736147757255, "fpr": 0.014381591562799617, "fnr": 0.004246284501061571, "precision": 0.9842602308499475, "recall": 0.9957537154989384, "tp": 938, "fp": 15, "tn": 1028, "fn": 4}, "seconds": 7.436724876984954, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.023242875933647156}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.09870421367697418}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.09103388615185395}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.08559242460799094}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.08142673827601524}
+{"event": "epoch_completed", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 2, "train_loss": 0.08142673827601524, "validation_loss": 0.04708422415770159, "validation": {"threshold": 0.14609317481517792, "f1": 0.987772461456672, "fpr": 0.009587727708533078, "fnr": 0.013800424628450107, "precision": 0.9893503727369543, "recall": 0.9861995753715499, "tp": 929, "fp": 10, "tn": 1033, "fn": 13}, "seconds": 7.074230087921023, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.005881537217646837}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.05551650815876201}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.046526194037869575}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.04503090923341612}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.04545826192128596}
+{"event": "epoch_completed", "mode": "paired", "seed": 42, "lr": 0.0001, "epoch": 3, "train_loss": 0.04545826192128596, "validation_loss": 0.06737029994615079, "validation": {"threshold": 0.35971710085868835, "f1": 0.9829424307036247, "fpr": 0.011505273250239693, "fnr": 0.021231422505307854, "precision": 0.987152034261242, "recall": 0.9787685774946921, "tp": 922, "fp": 12, "tn": 1031, "fn": 20}, "seconds": 10.002421667799354, "train_examples": 11045}
+[2026-12-02T09:56:07+00:00] Selected paired learning_rate=5e-05 using clean validation
+[2026-12-02T09:56:07+00:00] Training BERT mode=paired, seed=43, learning_rate=5e-05
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.6930249333381653}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.5414026752114296}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.3694913930259645}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.29236758505925536}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.27219440007810813}
+{"event": "epoch_completed", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 1, "train_loss": 0.27219440007810813, "validation_loss": 0.07075272045926348, "validation": {"threshold": 0.04391470551490784, "f1": 0.9888712241653418, "fpr": 0.011505273250239693, "fnr": 0.009554140127388535, "precision": 0.9873015873015873, "recall": 0.9904458598726115, "tp": 933, "fp": 12, "tn": 1031, "fn": 9}, "seconds": 7.06871910020709, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.033859286457300186}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.10611543716862798}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.10017858071252704}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.09819590216657768}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.09899902524327081}
+{"event": "epoch_completed", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 2, "train_loss": 0.09899902524327081, "validation_loss": 0.04515110458803342, "validation": {"threshold": 0.20247749984264374, "f1": 0.9878242456326098, "fpr": 0.013422818791946308, "fnr": 0.009554140127388535, "precision": 0.9852164730728616, "recall": 0.9904458598726115, "tp": 933, "fp": 14, "tn": 1029, "fn": 9}, "seconds": 7.1037809532135725, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.011942809447646141}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.07921142274513841}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.06969670312711969}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.0629694030340761}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.06498973807341078}
+{"event": "epoch_completed", "mode": "paired", "seed": 43, "lr": 5e-05, "epoch": 3, "train_loss": 0.06498973807341078, "validation_loss": 0.051907094526257115, "validation": {"threshold": 0.3865129053592682, "f1": 0.9877594465141033, "fpr": 0.00862895493767977, "fnr": 0.014861995753715499, "precision": 0.9903948772678762, "recall": 0.9851380042462845, "tp": 928, "fp": 9, "tn": 1034, "fn": 14}, "seconds": 7.223747236654162, "train_examples": 11045}
+[2026-12-02T09:56:31+00:00] Training BERT mode=paired, seed=44, learning_rate=5e-05
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google--bert_uncased_L-4_H-256_A-4--387825ce42dbb39b87911cdf8e383ee3b25184f8 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 1, "steps": 346, "mean_loss": 0.678383469581604}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 100, "steps": 346, "mean_loss": 0.5547217378020286}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 200, "steps": 346, "mean_loss": 0.39011458825320006}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 300, "steps": 346, "mean_loss": 0.31548753319929046}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 1, "step": 346, "steps": 346, "mean_loss": 0.29133321110255284}
+{"event": "epoch_completed", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 1, "train_loss": 0.29133321110255284, "validation_loss": 0.04552987056223662, "validation": {"threshold": 0.22716698050498962, "f1": 0.9914893617021276, "fpr": 0.005752636625119847, "fnr": 0.010615711252653927, "precision": 0.9936034115138592, "recall": 0.9893842887473461, "tp": 932, "fp": 6, "tn": 1037, "fn": 10}, "seconds": 7.891853488981724, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 1, "steps": 346, "mean_loss": 0.044687338173389435}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 100, "steps": 346, "mean_loss": 0.11572879416868091}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 200, "steps": 346, "mean_loss": 0.1118319347826764}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 300, "steps": 346, "mean_loss": 0.11415259837172925}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 2, "step": 346, "steps": 346, "mean_loss": 0.11210354554415046}
+{"event": "epoch_completed", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 2, "train_loss": 0.11210354554415046, "validation_loss": 0.04865772965263285, "validation": {"threshold": 0.03723059222102165, "f1": 0.9925690021231423, "fpr": 0.006711409395973154, "fnr": 0.0074309978768577496, "precision": 0.9925690021231423, "recall": 0.9925690021231423, "tp": 935, "fp": 7, "tn": 1036, "fn": 7}, "seconds": 6.994145663455129, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 1, "steps": 346, "mean_loss": 0.15419729053974152}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 100, "steps": 346, "mean_loss": 0.08314465819858015}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 200, "steps": 346, "mean_loss": 0.07513554267352447}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 300, "steps": 346, "mean_loss": 0.07622130456535767}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 3, "step": 346, "steps": 346, "mean_loss": 0.07720443171087692}
+{"event": "epoch_completed", "mode": "paired", "seed": 44, "lr": 5e-05, "epoch": 3, "train_loss": 0.07720443171087692, "validation_loss": 0.049895750052795305, "validation": {"threshold": 0.012728532776236534, "f1": 0.9915254237288136, "fpr": 0.009587727708533078, "fnr": 0.006369426751592357, "precision": 0.9894291754756871, "recall": 0.9936305732484076, "tp": 936, "fp": 10, "tn": 1033, "fn": 6}, "seconds": 6.987524418160319, "train_examples": 11045}
+[2026-12-02T09:56:56+00:00] ALL training/tuning finished; selections frozen: 00432aa08d325fc75a3d16e27e9dfd2725e2fe414f5b1b71b84786dc94e41433
+[2026-12-02T09:56:56+00:00] Retrieving individual references for official_test: 2101 rows
+[2026-12-02T09:56:57+00:00] Retrieving paired references for official_test: 2101 rows
+[2026-12-02T09:56:59+00:00] Predicting official_test, condition=tfidf_lr, seed=42
+[2026-12-02T09:56:59+00:00] Predicting official_test, condition=bert_single, seed=42
+[2026-12-02T09:57:00+00:00] Predicting official_test, condition=bert_single, seed=43
+[2026-12-02T09:57:00+00:00] Predicting official_test, condition=bert_single, seed=44
+[2026-12-02T09:57:00+00:00] Predicting official_test, condition=bert_individual, seed=42
+[2026-12-02T09:57:01+00:00] Predicting official_test, condition=bert_individual, seed=43
+[2026-12-02T09:57:02+00:00] Predicting official_test, condition=bert_individual, seed=44
+[2026-12-02T09:57:03+00:00] Predicting official_test, condition=bert_paired, seed=42
+[2026-12-02T09:57:03+00:00] Predicting official_test, condition=bert_paired, seed=43
+[2026-12-02T09:57:04+00:00] Predicting official_test, condition=bert_paired, seed=44
+[2026-12-02T09:57:05+00:00] Retrieving individual references for boundary_all: 1200 rows
+[2026-12-02T09:57:06+00:00] Retrieving paired references for boundary_all: 1200 rows
+[2026-12-02T09:57:08+00:00] Predicting boundary_all, condition=tfidf_lr, seed=42
+[2026-12-02T09:57:08+00:00] Predicting boundary_all, condition=bert_single, seed=42
+[2026-12-02T09:57:08+00:00] Predicting boundary_all, condition=bert_single, seed=43
+[2026-12-02T09:57:09+00:00] Predicting boundary_all, condition=bert_single, seed=44
+[2026-12-02T09:57:09+00:00] Predicting boundary_all, condition=bert_individual, seed=42
+[2026-12-02T09:57:10+00:00] Predicting boundary_all, condition=bert_individual, seed=43
+[2026-12-02T09:57:10+00:00] Predicting boundary_all, condition=bert_individual, seed=44
+[2026-12-02T09:57:11+00:00] Predicting boundary_all, condition=bert_paired, seed=42
+[2026-12-02T09:57:12+00:00] Predicting boundary_all, condition=bert_paired, seed=43
+[2026-12-02T09:57:12+00:00] Predicting boundary_all, condition=bert_paired, seed=44
+[2026-12-02T09:57:14+00:00] Experiment completed. Results: /workspace/project/results

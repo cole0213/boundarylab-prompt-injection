@@ -1,0 +1,1 @@
+Run experiments only in the authorized Linux Docker container. Never run on the local PC. Command inside container: python experiment.py --root /workspace/project --device cuda. Frozen original checkpoints remain on server /root/06_SGS/results/runs. Consult protocol.json, selections.json, model_manifest.json and data/manifest.json for exact settings and data revisions.
